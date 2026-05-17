@@ -1,0 +1,15 @@
+# YOLOv8-pose dataset config — microcentrifuge tube orientation
+path: .  # relative to this file — update if cloned to a different location
+train: images/train
+val:   images/val
+test:  images/test
+
+nc: 1
+names: ['tube']
+
+# 2 keypoints × 3 values (x, y, visibility)
+kpt_shape: [2, 3]
+
+# Horizontal flip: keypoint indices do NOT swap (joint stays joint, tab stays tab).
+# Only their pixel positions are mirrored — YOLO handles that automatically.
+flip_idx: [0, 1]

@@ -1,0 +1,8 @@
+matplotlib==3.10.9
+numpy==2.4.5
+opencv-python==4.13.0.92
+scipy==1.17.1
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+ultralytics==8.4.51
+ultralytics-thop==2.0.19
